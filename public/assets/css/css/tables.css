@@ -1,0 +1,162 @@
+/* ===========================================
+   TABLE STYLE
+=========================================== */
+
+.table {
+    margin-bottom: 0;
+}
+
+.table th {
+    background: #1647d7;
+    color: #4e73df;
+    font-weight: 700;
+    border-top: none !important;
+    vertical-align: middle;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+/* ===========================================
+   CARD
+=========================================== */
+
+.card-table {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.card-table .card-header {
+    background: #ffffff;
+    border-bottom: 1px solid #e3e6f0;
+    padding: 1rem 1.25rem;
+}
+
+/* ===========================================
+   BADGE
+=========================================== */
+
+.badge {
+    font-size: 0.85rem;
+    padding: 0.4rem 0.75rem;
+    border-radius: 0.4rem;
+    font-weight: 600;
+}
+
+.badge-success {
+    background: #1cc88a;
+    color: #ffffff;
+}
+
+.badge-warning {
+    background: #f6c23e;
+    color: #ffffff;
+}
+
+.badge-info {
+    background: #36b9cc;
+    color: #ffffff;
+}
+
+/* ===========================================
+   DATATABLES
+=========================================== */
+
+.dataTables_wrapper .dataTables_length,
+.dataTables_wrapper .dataTables_filter {
+    margin-bottom: 15px;
+}
+
+.dataTables_wrapper .dataTables_filter input,
+.dataTables_wrapper .dataTables_length select {
+    border: 1px solid #d1d3e2;
+    border-radius: 6px;
+    padding: 6px 10px;
+    outline: none;
+}
+
+.dataTables_wrapper .dataTables_filter input:focus,
+.dataTables_wrapper .dataTables_length select:focus {
+    border-color: #4e73df;
+    box-shadow: 0 0 5px rgba(78, 115, 223, .25);
+}
+
+.dataTables_wrapper .dataTables_info {
+    color: #6c757d;
+    margin-top: 15px;
+}
+
+.dataTables_wrapper .dataTables_paginate {
+    margin-top: 10px;
+}
+
+.dataTables_wrapper .paginate_button {
+    border-radius: 6px !important;
+    margin: 0 2px;
+}
+
+.dataTables_wrapper .paginate_button.current {
+    background: #4e73df !important;
+    border-color: #4e73df !important;
+    color: #ffffff !important;
+}
+
+.dataTables_wrapper .paginate_button:hover {
+    background: #375ad3 !important;
+    border-color: #375ad3 !important;
+    color: #ffffff !important;
+}
+
+/* ===========================================
+   TEXT
+=========================================== */
+
+.text-price {
+    font-weight: 700;
+    color: #2e2e2e;
+}
+
+.text-date {
+    color: #6c757d;
+    font-size: .85rem;
+    font-weight: 600;
+}
+
+.text-name {
+    font-weight: 700;
+    color: #2e2e2e;
+}
+
+/* ===========================================
+   TABLE FOOTER
+=========================================== */
+
+.table tfoot tr {
+    background: #0fea21;
+    font-weight: 700;
+}
+
+/* ===========================================
+   RESPONSIVE
+=========================================== */
+
+@media (max-width: 768px) {
+
+    .table {
+        font-size: 0.85rem;
+    }
+
+    .badge {
+        font-size: 0.75rem;
+    }
+
+    .dataTables_wrapper .dataTables_length,
+    .dataTables_wrapper .dataTables_filter,
+    .dataTables_wrapper .dataTables_info,
+    .dataTables_wrapper .dataTables_paginate {
+        text-align: center;
+        float: none;
+    }
+}
