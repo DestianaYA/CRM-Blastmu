@@ -8,4 +8,5 @@ test/*
 web_vps.sh
 bash.sh
 env.docker
-vendor/*
+vendor/*public/vendor/*
+public/vendor/*
